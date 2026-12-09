@@ -358,6 +358,17 @@ const BYTEDANCE_PICKS: string[] = [
   "find-numbers-with-even-number-of-digits",
 ];
 
+/**
+ * LeetCode questions that Robinhood interview reports name (notes read
+ * 9 Dec 2026) and the snapshot's Robinhood tag lacks; the third one
+ * reported, Number of Orders in the Backlog, is already in the snapshot.
+ * Nominal scores, like the guide picks.
+ */
+const ROBINHOOD_PICKS: string[] = [
+  "reachable-nodes-in-subdivided-graph",
+  "evaluate-division",
+];
+
 /** Questions the snapshot lacks, with LeetCode's own metadata. */
 const META: Record<string, NonNullable<CuratedQuestion["meta"]>> = {
   "maximum-number-of-upgradable-servers": {
@@ -430,6 +441,13 @@ export const curatedListings: CuratedListing[] = [
   {
     company: "bytedance",
     questions: BYTEDANCE_PICKS.map((slug) => ({
+      slug,
+      scores: { all: GUIDE_PICK_SCORE },
+    })),
+  },
+  {
+    company: "robinhood",
+    questions: ROBINHOOD_PICKS.map((slug) => ({
       slug,
       scores: { all: GUIDE_PICK_SCORE },
     })),

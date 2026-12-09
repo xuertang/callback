@@ -1181,13 +1181,14 @@ export const companies: Company[] = ([] = [
     slug: "robinhood",
     name: "Robinhood",
     blurb:
-      "Loops built around trading surfaces — coding rounds, a design round on order flow and real-time data, plus a behavioral round.",
+      "A small set of questions repeats across loops: financial simulations with string inputs and strict invariants, where code has to run and correctness counts for more than cleverness. The project deep dive is a scored round, and the job scheduler is the usual design prompt.",
     process: [
-      "Recruiter screen",
-      "Technical phone screen",
-      "Onsite: two coding rounds",
-      "System design round on real-time trading data",
-      "Behavioral round",
+      "Recruiter call",
+      "Technical screen: 60 minutes of live coding on CoderPad, and the code must run",
+      "Virtual onsite: project deep dive, presented with a diagram and then challenged",
+      "Virtual onsite: coding, with a follow-up that has to be coded",
+      "Virtual onsite: system design; corporate-engineering roles add a design round with AI components",
+      "Hiring manager conversation and team match",
     ],
   },
   {

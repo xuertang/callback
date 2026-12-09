@@ -73,6 +73,8 @@ import { tiktokPythonJudgesA } from "../lib/seed-python-tiktok-a";
 import { tiktokPythonJudgesB } from "../lib/seed-python-tiktok-b";
 import { tiktokPythonJudgesC } from "../lib/seed-python-tiktok-c";
 import { tiktokPythonJudgesD } from "../lib/seed-python-tiktok-d";
+import { robinhoodPythonJudgesA } from "../lib/seed-python-robinhood-a";
+import { robinhoodPythonJudgesB } from "../lib/seed-python-robinhood-b";
 import { typescriptJudges } from "../lib/seed-typescript";
 import { appleTypescriptJudges } from "../lib/seed-typescript-apple";
 import { appleTypescriptJudgesB } from "../lib/seed-typescript-apple-b";
@@ -320,7 +322,9 @@ async function main() {
                 tiktokPythonJudgesA[problem.slug] ??
                 tiktokPythonJudgesB[problem.slug] ??
                 tiktokPythonJudgesC[problem.slug] ??
-                tiktokPythonJudgesD[problem.slug],
+                tiktokPythonJudgesD[problem.slug] ??
+                robinhoodPythonJudgesA[problem.slug] ??
+                robinhoodPythonJudgesB[problem.slug],
               typescript:
                 typescriptJudges[problem.slug] ??
                 appleTypescriptJudges[problem.slug] ??

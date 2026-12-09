@@ -12,8 +12,8 @@ export const extraCompanyTags: Record<string, string[]> = {
   // TikTok and ByteDance (reports read 10 Nov 2026), with Disney where it
   // shares the question.
   "lru-cache": ["disney", "bytedance", "tiktok"],
-  "conflict-with-teammate": ["disney", "bytedance", "tiktok"],
-  "project-you-are-most-proud-of": ["disney", "bytedance", "tiktok"],
+  "conflict-with-teammate": ["disney", "bytedance", "tiktok", "robinhood"],
+  "project-you-are-most-proud-of": ["disney", "bytedance", "tiktok", "robinhood"],
   "hardest-situation-at-work": ["disney", "bytedance", "tiktok"],
   "course-schedule": ["bytedance", "tiktok"],
   "topological-sort": ["bytedance", "tiktok"],
@@ -26,15 +26,21 @@ export const extraCompanyTags: Record<string, string[]> = {
   "square-root-binary-search": ["bytedance", "tiktok"],
   "design-rate-limiter": ["bytedance"],
   "design-url-shortener": ["bytedance"],
-  "design-distributed-job-scheduler": ["bytedance"],
+  "design-distributed-job-scheduler": ["bytedance", "robinhood"],
   "design-notification-system": ["tiktok"],
   "design-distributed-kv-store": ["tiktok"],
   "design-personalized-recommendations": ["bytedance", "tiktok"],
-  "how-do-you-use-ai-tools": ["bytedance", "tiktok"],
+  "how-do-you-use-ai-tools": ["bytedance", "tiktok", "robinhood"],
   "ambiguous-requirements": ["bytedance", "tiktok"],
   "competing-priorities": ["bytedance", "tiktok"],
   "implement-promise-all": ["tiktok"],
   "top-earners-per-department": ["tiktok"],
+  // Robinhood (notes read 9 Dec 2026), added above where it shares a
+  // question with the other banks: the job scheduler that almost every
+  // onsite report names, the conflict and most-impactful-project prompts,
+  // and "how do you use AI at work".
+  "design-payment-holds-and-settlement": ["robinhood"],
+  "a-time-you-failed": ["robinhood"],
 };
 
 /**

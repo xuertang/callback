@@ -256,6 +256,16 @@ export const problemTopics: Record<string, string[]> = {
   "max-path-sum-with-path": ["Dynamic Programming", "Tree", "Binary Tree", "Depth-First Search"],
   "reverse-k-group-order": ["Linked List"],
   "kv-store-serialization": ["Hash Table", "String", "Design"],
+  "dependency-load-factor": ["Hash Table", "Graph Theory", "Depth-First Search", "Topological Sort", "Memoization"],
+  "referral-leaderboard": ["Hash Table", "Tree", "Sorting", "Simulation"],
+  "fractional-share-inventory": ["Hash Table", "Math", "String", "Simulation"],
+  "fractional-share-inventory-log": ["Hash Table", "Math", "String", "Simulation"],
+  "friend-requests-and-transfers": ["Hash Table", "Design", "Simulation"],
+  "top-words-in-a-book": ["Hash Table", "String", "Sorting", "Heap (Priority Queue)", "Counting"],
+  "duplicate-trade-events": ["Array", "Hash Table", "Sliding Window"],
+  "candlestick-classifier": ["String", "Math", "Simulation"],
+  "day-calendar-layout": ["Array", "Greedy", "Sorting", "Heap (Priority Queue)", "Sweep Line"],
+  "three-row-string-packing": ["Array", "String", "Greedy", "Simulation"],
 };
 
 /**

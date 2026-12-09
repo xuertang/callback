@@ -98,6 +98,11 @@ export const curatedSimilar: Record<string, string[]> = {
   "redis-persistence-and-scaling-explained": ["cache-stampede-on-hot-key", "design-distributed-kv-store", "cap-theorem-explained"],
   "disk-full-troubleshooting": ["slow-backend-triage", "virtual-memory-explained", "design-centralized-logging"],
   "slow-backend-triage": ["disk-full-troubleshooting", "design-overload-protection", "kubernetes-request-path-explained", "design-distributed-metrics-system"],
+  "design-internal-ai-workflow-system": ["design-rag-agent-system", "design-ai-qa-pipeline", "design-authorization-and-audit-logging", "design-audit-log-service"],
+  "design-order-execution-system": ["design-payment-holds-and-settlement", "design-stock-quote-api", "design-realtime-auction", "design-distributed-job-scheduler"],
+  "design-stock-quote-api": ["design-order-execution-system", "design-distributed-metrics-system", "design-live-comment-overlay", "design-notification-system"],
+  "design-authorization-and-audit-logging": ["design-audit-log-service", "design-secure-trading-app", "design-internal-ai-workflow-system"],
+  "design-secure-trading-app": ["design-authorization-and-audit-logging", "design-order-execution-system", "design-payment-holds-and-settlement"],
 };
 
 /**

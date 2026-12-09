@@ -91,6 +91,15 @@ import { tiktokDesignProblemsB } from "./seed-tiktok-design-b";
 import { tiktokConceptProblems } from "./seed-tiktok-concepts";
 import { tiktokFrontendProblems } from "./seed-tiktok-frontend";
 import { tiktokBehavioralProblems } from "./seed-tiktok-behavioral";
+import { robinhoodProblemsA } from "./seed-robinhood-a";
+import { robinhoodProblemsB } from "./seed-robinhood-b";
+import { robinhoodProblemsC } from "./seed-robinhood-c";
+import { robinhoodProblemsD } from "./seed-robinhood-d";
+import { robinhoodProblemsE } from "./seed-robinhood-e";
+import { robinhoodFrontendProblems } from "./seed-robinhood-frontend";
+import { robinhoodDesignProblemsA } from "./seed-robinhood-design-a";
+import { robinhoodDesignProblemsB } from "./seed-robinhood-design-b";
+import { robinhoodBehavioralProblems } from "./seed-robinhood-behavioral";
 import { withCompanyTags } from "./seed-company-tags";
 import { appleProblemsA } from "./seed-apple-a";
 import { appleProblemsB } from "./seed-apple-b";
@@ -3165,6 +3174,15 @@ ORDER BY department, employee;
   ...tiktokConceptProblems,
   ...tiktokFrontendProblems,
   ...tiktokBehavioralProblems,
+  ...robinhoodProblemsA,
+  ...robinhoodProblemsB,
+  ...robinhoodProblemsC,
+  ...robinhoodProblemsD,
+  ...robinhoodProblemsE,
+  ...robinhoodFrontendProblems,
+  ...robinhoodDesignProblemsA,
+  ...robinhoodDesignProblemsB,
+  ...robinhoodBehavioralProblems,
 ];
 
 // Every authored problem, plus the companies that share a question another
