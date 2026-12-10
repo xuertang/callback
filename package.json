@@ -36,6 +36,7 @@
     "@testing-library/react": "^16.3.3",
     "@testing-library/user-event": "^14.6.8",
     "@uiw/react-codemirror": "^4.25.11",
+    "@vercel/analytics": "^2.0.1",
     "@vitest/expect": "^5.0.5",
     "@vitest/spy": "^5.0.5",
     "@vitest/utils": "^5.0.5",

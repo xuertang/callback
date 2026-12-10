@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import { Nav } from "@/components/nav";
 import { ProgressProvider } from "@/components/progress";
@@ -46,6 +47,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             Callback — interview prep for engineers.
           </div>
         </footer>
+        {/* Vercel Web Analytics: page views, no cookies. It reports only from a
+            Vercel deployment with Web Analytics enabled; in development it logs
+            to the console instead of sending. */}
+        <Analytics />
       </body>
     </html>
   );
